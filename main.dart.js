@@ -42510,7 +42510,7 @@ $S:402}
 A.o3.prototype={
 aj(){return new A.Ql(new A.qe(B.eS,$.ay()),A.d([],t.s))}}
 A.Ql.prototype={
-av(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e="https://your-backend.onrender.com",d=null,c="query"
+av(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e="https://astroapp-backend-2sth.onrender.com",d=null,c="query"
 this.aP()
 s=t.N
 r=t.z
@@ -42521,7 +42521,7 @@ n=p.gdL(p)
 m=$.asQ.ai(0,o)&&$.asQ.h(0,o).d.ai(0,n)
 l=q.h(0,"forceNew")===!0||q.h(0,"force new connection")===!0||!1===q.h(0,"multiplex")||m
 k=A.c0()
-if(l){$.aGR().aV(B.q,"ignoring socket cache for https://your-backend.onrender.com",d,d)
+if(l){$.aGR().aV(B.q,"ignoring socket cache for https://astroapp-backend-2sth.onrender.com",d,d)
 k.b=A.azT(q,e)}else{j=$.asQ.h(0,o)
 if(j==null){j=A.azT(q,e)
 $.asQ.m(0,o,j)}k.b=j}if(p.glp(p).length!==0&&q.h(0,c)==null)q.m(0,c,p.glp(p))
